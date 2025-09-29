@@ -1,0 +1,79 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+h1{
+    background-color: white;
+    position: relative;
+    background-image: url(./image.avif);
+    background-size: cover;
+    background-position: center;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    z-index: 9999;
+}
+nav h4{
+    position: relative;
+    z-index: 999;
+}
+header{
+
+    border-bottom: 2px solid #222;
+    border-top:  2px solid #222;
+}
+nav h4:hover{
+    padding:2px 2px ;
+    border-radius: 50px; ;
+    background-color: royalblue;
+    color: white;
+    cursor: pointer;
+}
+button:hover{
+    background-color: white;
+    color: royalblue;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+.bg-image {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  z-index: 0;
+  filter: blur(5px);
+}
+.bg1 {
+  background-image: url('./mern.webp');
+  background-size: cover;
+  height: 100%;
+}
+
+.bg2 {
+  background-image: url('./design.png');
+}
+
+.bg3 {
+  background-image: url('./programming.webp');
+
+}
+#programmer[data-bg="bg3"]:hover ~ .bg3{
+    opacity: 1;
+}
+#webDeveloper[data-bg="bg1"]:hover ~ .bg1{
+    opacity: 1;
+}
+#webDeveloper[data-bg="bg1"]:hover ~ .bg1{
+    opacity: 1;
+}
+#designer[data-bg="bg2"]:hover ~ .bg2{
+    opacity: 1;
+}

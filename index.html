@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+        <header id="header" class="text-center p-16 relative flex justify-center items-center">
+            <div id="name" class=" w-1/2 bg-white fit-content">
+                <h1 class="text-7xl font-bold">Abhiraj Chauhan</h1>
+                <nav class="flex justify-center gap-2 mt-2 ">
+                    <h4 data-bg="bg1" id="webDeveloper" class="">Web Developer  </h4>
+                    <h4>|</h4>
+                    <h4 data-bg="bg2" id="designer" class="">  Designer  </h4>
+                    <h4>|</h4>
+                    <h4 data-bg="bg3" id="programmer" class="">Programmer</h4>
+                    <div class="bg-image bg1"></div>
+                    <div class="bg-image bg2"></div>
+                    <div class="bg-image bg3"></div>
+                </nav>
+            </div>
+        </header>
+        <main class="p-20">
+            <article class="flex flex-col items-center gap-8 bg-red-100 p-16 rounded-xl border-2 border-black">
+                <h1 class=" text-4xl">About Me</h1>
+                <p class="text-2xl leading-tight w-1/2 text-center">Hello I'm learning web development. This is my resume style web-page. My goal is to become expert in <br> <span class="text-[#22818c]">web development .</span></p>
+            </article>
+            <article class="flex flex-col items-center gap-8 bg-yellow-100 p-16 rounded-xl mt-20 border-2 border-black">
+                <h1 class=" text-4xl">Education</h1>
+                <button class="px-[10rem] py-[1rem] bg-blue-400 text-white rounded-xl">B.Tech in Computer Science - SATI</button>
+                <button class="px-[10.7rem] py-[1rem] bg-blue-400 text-white rounded-xl">Higher Secondary School - XYZ</button>
+            </article>
+             <article class="flex flex-col items-center gap-8 bg-blue-100 p-16 rounded-xl mt-20 border-2 border-black">
+                <h1 class=" text-4xl">Skills</h1>
+                <button class="px-[10.7rem] py-[1rem] bg-blue-400 text-white rounded-xl">Web Development</button>
+                <button class="px-[10.7rem] py-[1rem] bg-blue-400 text-white rounded-xl">Java Programming</button>
+                <button class="px-[13.5rem] py-[1rem] bg-blue-400 text-white rounded-xl">NextJS</button>
+                <button class="px-[11.5rem] py-[1rem] bg-blue-400 text-white rounded-xl">UI/UX Designing</button>
+            </article>
+            <article class="flex flex-col items-center gap-8 bg-green-100 p-16 rounded-xl mt-20 border-2 border-black">
+                <h1 class=" text-4xl">Projects</h1>
+                <button class="px-[10.7rem] py-[1rem] bg-blue-400 text-white rounded-xl">Portfolio Website</button>
+                <button class="px-[10.7rem] py-[1rem] bg-blue-400 text-white rounded-xl">Landing Page Product Design</button>
+                
+            </article>
+            <article class="flex flex-col items-center gap-8 bg-blue-100 p-16 rounded-xl mt-20 border-2 border-black">
+                <h1 class=" text-4xl">Contact Me</h1>
+                <form class="flex flex-col gap-6 mt-12 w-full max-w-md p-4 bg-white rounded-xl">
+                <label class="text-lg font-semibold " for="naam">Name</label>
+                <input id="naam" type="text" placeholder="Your Name" class="p-3 rounded border border-gray-400"/>
+
+                <label class="text-lg font-semibold" for="email">Email</label>
+                <input id="email" type="email" placeholder="Your Email" class="p-3 rounded border border-gray-400"/>
+
+                <label class="text-lg font-semibold" for="message">Message</label>
+                <textarea id="message" rows="4" placeholder="Your Message" class="p-3 rounded border border-gray-400 resize-none"></textarea>
+
+                <button type="submit" class="bg-blue-400 text-white py-3 rounded-xl hover:bg-white hover:text-blue-400 transition">
+                 Send Message
+                </button>
+                </form>
+            </article>
+        </main>
+        <footer class="footer text-center p-9 bg-white text-black border-t-2 border-b-2 border-black relative flex justify-center items-center mb-2">
+                <p>&copy; 2025 Abhiraj Chauhan. All rights reserved.</p>
+               </footer>
+               <div>.</div>
+
+</body>
+</html>
